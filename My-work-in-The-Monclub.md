@@ -2,6 +2,6 @@ This page serves as a version controlled claim to original content associated wi
 
 Everything written or referenced here is copyright protected.
 
-1. content and work under [monclub.webflow.io]
-   - [monclub.webflow.io/blog/CAA]
-   - [monclub.webflow.io/blog/MonCloud]
+- All original work and content under [monclub.webflow.io](monclub.webflow.io), including but not limited to:
+   - [CAA](monclub.webflow.io/blog/CAA)
+   - [MonCloud](monclub.webflow.io/blog/MonCloud)
